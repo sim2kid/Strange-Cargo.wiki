@@ -5,4 +5,6 @@ Click the links below to explore design aspects of Strange Cargo.
 * Pet Care and Needs
 * Environment Interaction
 * Art and Style
+* General Gameplay (Day structure and general format)
+
 
