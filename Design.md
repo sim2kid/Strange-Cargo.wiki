@@ -1,4 +1,5 @@
 ## Welcome to the game design wiki for Strange Cargo. 
+Strange Cargo is a game inspired by the likes of Nintendogs, Animal Crossing, and others. Take care of special monsters and make lifelong friends at the Strange Cargo Adoption Center.
 
 ## Pet Generation
 Strange Cargo uses a unique system for pet generation. Instead of having fully connected models and finite textures for pets, randomization is deployed to allow for unique animals to care and love. This design is used to allow for a sense of individuality when playing the game. A pet that your friend has may nearly be impossible to be naturally generated in your game. This is done by separating the pet model into sections that are stitched together upon generation. In addition to this, specialty textures are used to allow for a variety of colors pallets to be applied to your pet at a randomized scale.
@@ -9,7 +10,19 @@ All of the categories circled above are parts that are randomized per pet. This 
 
 
 ## Pet Care and Needs
-Your pets needs work on a metered system that is measured by points. For example, your pet has a maximum meter of 200 social points. Naturally, this meter starts out maxed out at 200 but will decay over time. In order to keep your pet happy you need to keep their stats up, or in some cases down. Playing with your pet via various interactions will raise their social by set values. Scratching your pet on their head may give your pet 25 social points on their meter while playing fetch with them may give them 50. The main gameplay loop Strange Cargo has to offer is interacting with your pet to keep them happy. Their happiness allows you to progress in the game (see General Gameplay). Sometimes actions you may take to change one stat will affect another. An example of this is your pet using the bathroom. If you pet needs to go outside to go potty, their bladder stat will be lowered but so will their hygiene. Your pet having a low bladder is important 
+Your pet's needs work on a metered system that is measured by points. For example, your pet has a maximum meter of 200 social points. Naturally, this meter starts out maxed out at 200 but will decay over time. In order to keep your pet happy you need to keep their stats up, or in some cases down. Playing with your pet via various interactions will raise their social by set values. Scratching your pet on their head may give your pet 25 social points on their meter while playing fetch with them may give them 50. The main gameplay loop Strange Cargo has to offer is interacting with your pet to keep them happy. Their happiness allows you to progress in the game (_see General Gameplay_). Sometimes actions you may take to change one stat will affect another. An example of this is your pet using the bathroom. If you pet needs to go outside to go potty, their bladder stat will be lowered but so will their hygiene. Your pet having a low bladder is important but so is keeping their hygiene up. Taking care of your pets with these needs that interact with each other may seem simple at first but can become a challenge the more creatures you take on.
+
+Overall, Strange Cargo's pets have 6 stats:
+* Appetite
+* Bladder
+* Social
+* Energy
+* Happiness
+* Hygiene
+
+![](https://github.com/sim2kid/Strange-Cargo/blob/main/Wiki%20Images/Needs%20Diagram.png?raw=true)
+
+
 
 ## Environment Interaction
 
