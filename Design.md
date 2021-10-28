@@ -5,6 +5,8 @@ Strange Cargo uses a unique system for pet generation. Instead of having fully c
 
 ![](https://github.com/sim2kid/Strange-Cargo/blob/main/Wiki%20Images/Strange%20Cargo%20Style%20Wiki%201.png?raw=true)
 
+All of the categories circled above are parts that are randomized per pet. This is achieved by using the same rig and modeling new parts to their respective bone. After being modeled, these respective body parts can be randomized to the model upon runtime, creating a unique final product. 
+
 
 ## Pet Care and Needs
 
