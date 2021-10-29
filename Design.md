@@ -27,6 +27,8 @@ As seen in the picture above, these stats interact with each other. Mastering th
 ## Environment Interaction
 The way the player interacts with the environment is a little different than most simulation games. Our goal is to create something we call 'pick up and play' where a majority of the items you interact with are not abstracted, but something that exists in the environment at all times. This means when you start to buy items for your pet, such as food and toys, they don't exist in a menu, but in the 3D environment itself. This allows for high immersion and plays into the general structure of the day, which is a day by day structure with fixed day lengths. 
 
+This structure does have its advantages as well as its disadvantages. It can easily be ported to VR, which is something that would mesh well with the game style. A downside is having to carry around necessary tools all the time. In order to check in on your pets stats, you must bring a clipboard up to them which displays the information you need. Having to have this on you at all times would be frustrating because it would have to be picked up and set down anytime you would need to perform an action. This is circumvented by having the clipboard on your character at all times but out of site when needed. The clipboard can be summoned on your offhand, allowing you to view information while continuing to perform actions. 
+
 ## Art and Style
 
 ### Models
