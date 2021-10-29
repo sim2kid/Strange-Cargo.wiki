@@ -33,22 +33,16 @@ Overall, Strange Cargo's pets have 6 stats:
 Models will be relatively simplistic and low detail, but not low in quality. Clean curved lines allow for an animated yet simple look. This relates well to the cute chibi-inspired artstyle the game is aiming at. Due to us wanting to use the same skeleton for our ‘generated’ models, extra details outside of our set rig on models will not be animated. This will also cause all varied body parts made to have to be tailored to one rig. Multiple types of each body part are to be made and randomly combined to create a unique creature.
 
 ### Texturing
-Texturing will be similar to our style of modeling - clean and curved lines. Colors will include the use of pastels and general use of light dither gradients. For the creature's model, most detail will be found in the texture. This texturing will be flat but allows for definition to be shown via bump mapping as shown below. Head models will be smooth and lack features as they will be added on in texture - mouth and all. 
+Texturing will be similar to our style of modeling - clean and curved lines. Colors will include the use of pastels and general use of light gradients. For the creature's model, most detail will be found in the texture. This texturing will be flat but allows for definition to be shown via bump mapping as shown below. Head models will be smooth and lack features as they will be added on in texture - mouth and all. 
 
-For expressions, there will be light animations made via swapping out facial textures. For our purposes, since fur color is randomized, faces will be a transparent png of just the facial features laid on top of randomized fur color, unlike the images below that include the fur texturing with the face texture. 
+For expressions, there will be light animations made via swapping out facial textures. For our purposes, since fur color is randomized, faces will be a transparent png of just the facial features laid on top of randomized fur color, unlike the images below that include the fur texturing with the face texture. This technique along with the style of the texture gives off a fun, cartoonish vibe to the character. 
 
-Some of these facial expressions may include:
-* Happy
-* Sad
-* Tired
-* Angry
-* Eating
-* Vocalizing
-* Etc.
+![](https://github.com/sim2kid/Strange-Cargo/blob/main/Wiki%20Images/Face%20Demo.jpg?raw=true)
+
 
 ### General Art Direction
 
-Since the creatures being taken care of in this game are monsters, there are less limitations made to body part creation. This can include things as crazy as a tentacle mohawk or as tame as cat ears. The overall aesthetic for the creatures can best be described as chibi. This can be summed up as cute, oversized, exaggerated, and soft. 
+Since the creatures being taken care of in this game are monsters, there are less limitations made to body part creation. This can include things as crazy as a tentacle mohawk or as tame as cat ears. The overall aesthetic for the creatures can best be described as chibi. This can be further summed up as cute, oversized, exaggerated, and soft. 
 
 ## General Gameplay (Day structure and general format)
 
