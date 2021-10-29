@@ -22,10 +22,10 @@ Overall, Strange Cargo's pets have 6 stats:
 
 ![](https://github.com/sim2kid/Strange-Cargo/blob/main/Wiki%20Images/Needs%20Diagram.png?raw=true)
 
-
+As seen in the picture above, these stats interact with each other. Mastering the balance of these interactions between multiple parts is the key to running a smooth, but strange adoption center. 
 
 ## Environment Interaction
-
+The way the player interacts with the environment is a little different than most simulation games. Our goal is to create something we call 'pick up and play' where a majority of the items you interact with are not abstracted, but something that exists in the environment at all times. This means when you start to buy items for your pet, such as food and toys, they don't exist in a menu, but in the 3D environment itself. This allows for high immersion and plays into the general structure of the day, which is a day by day structure with fixed day lengths. 
 
 ## Art and Style
 
