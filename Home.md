@@ -1,1 +1,1 @@
-Welcome to the Strange-Cargo wiki!
+Welcome to the Strange Cargo wiki!
