@@ -12,6 +12,8 @@ All of the categories circled above are parts that are randomized per pet. This 
 ## Pet Care and Needs
 Your pet's needs work on a metered system that is measured by points. For example, your pet has a maximum meter of 200 social points. Naturally, this meter starts out maxed out at 200 but will decay over time. In order to keep your pet happy you need to keep their stats up, or in some cases down. Playing with your pet via various interactions will raise their social by set values. Scratching your pet on their head may give your pet 25 social points on their meter while playing fetch with them may give them 50. The main gameplay loop Strange Cargo has to offer is interacting with your pet to keep them happy. Their happiness allows you to progress in the game (_see General Gameplay_). Sometimes actions you may take to change one stat will affect another. An example of this is your pet using the bathroom. If you pet needs to go outside to go potty, their bladder stat will be lowered but so will their hygiene. Your pet having a low bladder is important but so is keeping their hygiene up. Taking care of your pets with these needs that interact with each other may seem simple at first but can become a challenge the more creatures you take on.
 
+An example interaction with your pet and their needs would be feeding them. Giving them a serving of food may lower their appetite by 100 points while they're eating. To further this, giving them a serving of water would decrease it by another 50. In turn, these two actions raise the bladder stat by 50 over the course of these actions. 
+
 Overall, Strange Cargo's pets have 6 stats:
 * Appetite
 * Bladder
@@ -21,6 +23,8 @@ Overall, Strange Cargo's pets have 6 stats:
 * Hygiene
 
 ![](https://github.com/sim2kid/Strange-Cargo/blob/main/Wiki%20Images/Needs%20Diagram.png?raw=true)
+
+![](https://github.com/sim2kid/Strange-Cargo/blob/Level-Design/Wiki%20Images/Strange%20Cargo%20Needs%20Demo.png?raw=true)
 
 As seen in the picture above, these stats interact with each other. Mastering the balance of these interactions between multiple parts is the key to running a smooth, but strange adoption center. 
 
