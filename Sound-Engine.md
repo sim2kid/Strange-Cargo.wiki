@@ -47,7 +47,7 @@ This will require a TimeController to be in the scene to work.
 Interface
 
 *Summary*<br>
-Provides a basic structure for sound files to allow for dynamic and randomized sound.
+Provides a basic structure for sound files to allow for dynamic and randomized sound. The fields for Pitch, Volume, and Delay use a "ValueRange" object which has a Base Value and a Random Range with a Min and Max. You can read these using ValueRange.Read().
 
 *Exposed Fields*
 | Type | Field | Description |
@@ -79,3 +79,41 @@ Extends MonoBehaviour
 
 *Summary*<br>
 Controls the footsteps of the player (or NPC). Floor types are currently hardcoded in the [SoundRepository](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine#sound-repository).
+
+*Exposed Fields*
+| Type | Field | Description |
+| -- | -- | -- |
+| float | StepRate | The speed at which steps are played |
+| float | GroundCheckDistance | Adjust so that 'IsGrounded' is false during a jump | 
+| bool | isPlayer | True if this is the player character. If Configured, this will changed the behavior of the Sound Repository |
+
+# IAudioPlayer
+Interface
+
+*Summary*<br>
+Interface for an Audio Player.
+
+# Loop Sound
+Extends [BasicSound](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine#basic-sound)
+
+*Summary*<br>
+This will loop through sounds instead of picking them at random like a [BasicSound](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine#basic-sound). use the NextIndex() function to go to the next sound.
+
+*Exposed Methods*
+| Type | Method | Description |
+| -- | -- | -- |
+| void | NextIndex() | Changes the clip to the next sound in the repository |
+| void | SetIndex(int newIndex) | Sets the current index to newIndex |
+| int | Count() | Returns the number of sound clips in the repository |
+
+# Sound Repository
+
+*Summary*<br>
+This class loads AudioClips from our Database of file locations. If the toolbox is used, you can grab a copy of this class via `Toolbox.Instance.SoundPool`.
+
+*Exposed Methods*
+| Type | Method | Description |
+| -- | -- | -- |
+| List<AudioClip> | GrabBakedAudio(string location) | Returns a list of audio clips from the folder location provided. They should be in "Resources/Audio" |
+| List<AudioClip> | GrabLiveAudio(string location) | !! Currently Not Implemented !! Returns a list of audio clips from the folder location provided. They should be in "StreamingAssets/Audio" |
+| string | static EnviromentalSoundBank(Enviroment.Material enumm, bool? isAnimal) | Returns the file location of the footstep audio based on the material enumm. May take into account the second parameter to change the audio location. This is currently hardcoded. |
