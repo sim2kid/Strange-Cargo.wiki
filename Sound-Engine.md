@@ -117,3 +117,29 @@ This class loads AudioClips from our Database of file locations. If the toolbox 
 | List<AudioClip> | GrabBakedAudio(string location) | Returns a list of audio clips from the folder location provided. They should be in "Resources/Audio" |
 | List<AudioClip> | GrabLiveAudio(string location) | !! Currently Not Implemented !! Returns a list of audio clips from the folder location provided. They should be in "StreamingAssets/Audio" |
 | string | static EnviromentalSoundBank(Enviroment.Material enumm, bool? isAnimal) | Returns the file location of the footstep audio based on the material enumm. May take into account the second parameter to change the audio location. This is currently hardcoded. |
+
+# IMaterial
+Interface
+
+*Summary*<br>
+Basic interface for sound materials. 
+
+# Material 
+Enum
+
+*Summary*<br>
+The materials the environment may be made out of. Good use for sound implementation.
+
+| Name | Value |
+| -- | -- |
+| None | 0 |
+| Grass | 1 |
+| Tile | 2 |
+| Wood | 3 |
+
+# Surface Material
+Extends MonoBehaviour<br>
+Implements [IMaterial](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine#imaterial)
+
+*Summary*<br>
+Stores the material of an object.
