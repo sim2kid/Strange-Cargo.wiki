@@ -77,7 +77,7 @@ See the examples above if needed.
 
 
 # Shader Enum
-This is the list of all the built-in shaders. If the shader is for some reason not available in-game, the "Universal Render Pipeline/Lit" shader is used by default.
+This is the list of all the built-in shaders. If the shader is for some reason not available in-game, the "Creature" shader is used by default.
 | Shader | Int | Details |
 | -- | -- | -- |
 | Default Lit | 0 | This is the default lit Unity shader. If a shader number can't be found, this is what's used. |
