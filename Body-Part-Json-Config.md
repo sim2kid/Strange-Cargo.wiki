@@ -13,13 +13,13 @@ Other notes on part importing:
   * These parts can later be moved via the bone they're attached to using the "Offset" config option.
 
 ## Table of Contents
-* [Config Variables]()
-* [Shader Enum]()
+* [Config Variables](https://github.com/sim2kid/Strange-Cargo/wiki/Body-Part-Json-Config/#variables)
+* [Shader Enum](https://github.com/sim2kid/Strange-Cargo/wiki/Body-Part-Json-Config/#shader-enum)
 
 # Variables
 | Name | Type | Example | Description |
 | -- | -- | -- | -- |
-| Shader | Int | `"Shader": 1` | This field allows you to set the shader-based off on predefined shaders. The available shaders are listed in the [Shader Enum]() down below. |
+| Shader | Int | `"Shader": 1` | This field allows you to set the shader-based off on predefined shaders. The available shaders are listed in the [Shader Enum](https://github.com/sim2kid/Strange-Cargo/wiki/Body-Part-Json-Config/#shader-enum) down below. |
 | Patterns | Array of Strings | `"Patterns": [ "Koi.png", "Fox.jpeg" ]` | This field references files in the **StreamingAssets > Texture** folder. These are images that can be used as the part's pattern. All of these images must be RGB defined as they will be converted into random colors at the start of the game. The currently supported formats are PNG, JPG, and JPEG. PNG is desired for its alpha channel. |
 | Scale | Float | `"Scale": 0.1` | (Obsolete) This field only works on a Body bodypart since this is the root of the creature. This field may be overwritten after the game loads and should not be used to change the creature's size. If you are making your own body parts, please use one of the models already created as a reference for size. |
 | Sound | String | `"Sound": "Footsteps/Fish"` | (As of v0.1.24) This field is only loaded for legs. It designates the footstep profile to use. These sounds are loaded from the **StreamingAssets > Sound** folder. So, **StreamingAssets > Sound > Footsteps > Cat** would be written as `"Footsteps/Cat"`. |
@@ -29,6 +29,7 @@ Other notes on part importing:
 ## Example Config Files
 <details>
 <summary>Offset Example</summary>
+
 ```json
 {
     "Shader": 1,
@@ -42,6 +43,7 @@ Other notes on part importing:
 </details>
 <details>
 <summary>Footstep Profile Example</summary>
+
 ```json
 {
     "Shader": 1,
@@ -52,7 +54,9 @@ Other notes on part importing:
 }
 ```
 </details>
+<details>
 <summary>Another Basic Example</summary>
+
 ```json
 {
     "Shader": 1,
@@ -68,6 +72,7 @@ Other notes on part importing:
 * All fields should be separated with a **,** and the last field should not have one.
 * All strings need to be inside of quotes `"String"` but Ints and Floats (numbers) should be outside of them.
 * Arrays are enclosed by Square Brackets **[]** and should also have their contents comma separated
+
 See the examples above if needed.
 
 
