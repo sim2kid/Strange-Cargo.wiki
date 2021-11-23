@@ -23,12 +23,17 @@ Extends MonoBehaviour
 *Summary*<br>
 This is the universal interface for an Audio Source component. It allows for the addition of Basic Sound sterilized objects and can automatically loop and run delays based on an ISound.
 
+Note: The ExternalAudioPlayer has the same interface!
+
 *Exposed Fields*
 | Type | Field | Description |
 | -- | -- | -- |
 | bool | IsPlaying | (Ready-Only) True when the audio is playing |
 | bool | IsDelayed | (Ready-Only) True when audio is waiting to play (or waiting to continue if DelayAfter is true) |
 | [BasicSound](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine#basic-sound)| Sound | The sound information to play |
+| bool | DelayAfter | If true, the sound will play after a delay instead of before a delay. |
+| UnityEvent | OnPlay | This event is called every time an audio clip is played. |
+| float | Volume | The audio player's volume setting. It will get mixed with the volume of the sound to produce the output volume. |
 
 # Background Music
 Extends MonoBehaviour
