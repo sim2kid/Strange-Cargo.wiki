@@ -40,7 +40,8 @@ We will use the "Move" results for the Keyboard as the base example. Its default
 | Length | The number of buttons to display after the start. This will override the End option. | {move start=2 length=4} => "SD Up Left" |
 | Index | The single index of the button to display. This will override the Start, End, and Length options. | {move index=6} => "Down" |
 | Scheme | What schemes/device types should this option be shown. | {move scheme=keyboard} will only show with Keyboar&Mouse play. {move scheme=!keyboard} will always be shown excluding Keyboard&Mouse play. |
-| Device | What specific device should this option be shown. | {move device=playstation} will only show on a PlayStation controller. {move device=!xbox} will always be shown excluding for xbox controllers. |
+| Device | What specific device should this option be shown. | {move device=playstation} will only show on a PlayStation controller. {move device=!xbox} will always be shown excluding Xbox controllers. |
+| Tint | The about that the Vertext Color will influence the icon. By default, this is 0. This is a range from 0 to 1. | {move tint=1} will fully change colors while {move tint=0} will stay the original icon color.
 
 ## Examples
 Here's an example of how to use these options to make input look coherent for the case of "Move"
