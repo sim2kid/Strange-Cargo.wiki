@@ -1,3 +1,4 @@
+# Home
 * [Home](https://github.com/sim2kid/Strange-Cargo/wiki)
 # Design
 * [Concepts](https://github.com/sim2kid/Strange-Cargo/wiki/Design)
