@@ -8,7 +8,7 @@ The new sound system is broken down into 3 main parts:
 
 We will lightly go over each of these sections in this document.
 
-# Table of Contents
+## Table of Contents
 * [Audio Player](#Audio-Player)
 * [Sound Sources](#Sources)
   * [Internal Sources](#Internal-Sources)
