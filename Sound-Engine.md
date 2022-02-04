@@ -1,3 +1,9 @@
+Looking for the old sound engine? That's [kept here](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine-OLD)!
+
+*This page was last updated* **Feb 4th, 2022**
+
+# About
+
 The new sound system is broken down into 3 main parts:
 1. A Player where all sound is funneled through.
 2. A Source where sounds are loaded from files or from the internet.
@@ -5,10 +11,20 @@ The new sound system is broken down into 3 main parts:
 
 We will lightly go over each of these sections in this document.
 
-# Index
+# Table of Contents
 * [Audio Player](#Audio-Player)
 * [Sound Sources](#Sources)
+  * [Internal Sources](#Internal-Sources)
+    * [Silent Source](#Silent-Source)
+    * [Sound Clip](#Sound-Clip)
+    * [Resource Clip](#Resource-Clip)
+    * [Resource List](#Resource-List)
+  * [External Sources](#External-Sources)
 * [Sound Containers](#Containers)
+  * [ISound](#ISound)
+  * [Random Container](#Random-Container)
+  * [Sequence Container](#Sequence-Container)
+  * [Switch Container](#Switch-Container)
 
 # Audio Player
 The AudioPlayer component is the base component that helps interpret and play all containers and audio sources in this engine.
