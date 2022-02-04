@@ -1,7 +1,4 @@
 Looking for the old sound engine? That's [kept here](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine-OLD)!
-
-*This page was last updated* **Feb 4th, 2022**
-
 # About
 
 The new sound system is broken down into 3 main parts:
