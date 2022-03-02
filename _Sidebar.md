@@ -8,5 +8,6 @@
 * [Tooltip Icons](https://github.com/sim2kid/Strange-Cargo/wiki/Tooltip-Icons)
 * [Creature Generation Configs](https://github.com/sim2kid/Strange-Cargo/wiki/Body-Part-Json-Config)
 * [Dialogue System](https://github.com/SimmGames/com.simmgames.dialoguesystem)
+* [Import/Database](https://github.com/sim2kid/Strange-Cargo/wiki/Importer-Database-Reference)
 # Dev Tools
 * [Texture Aid](https://github.com/sim2kid/Strange-Cargo/wiki/Texture-Aid)
