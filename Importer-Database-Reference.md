@@ -26,4 +26,4 @@ The reference file itself is just a json file with the Path attribute.
 ```
 </details>
 
-It's important to make sure the files are properly related under the Top Level Location otherwise the file may not get added at all.
+It's important to make sure the files are properly related under the Top Level Location otherwise the file may not get added at all. In addition, all of these files should have the extension '.ref' as well. Without it, it'll be ignored by the importer altogether.
