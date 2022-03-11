@@ -93,10 +93,12 @@ When put into a container like a random container, the random container will tre
 As of now, no external sources have been written for this engine despite it being possible within the workings of the database. If needed, please make an Issue requesting it and it'll get added.
 
 # Containers
-A container is a sound that's made up of other sounds. The important part is how each of those other sounds are chosen to be played. A container can hold other containers and [sound sources](#Sources) as well.
+A container is a sound that's made up of other sounds. The important part is how each of those other sounds is chosen to be played. A container can hold other containers and [sound sources](#Sources) as well.
 
 ## ISound
 All sounds in the engine are using the ISound interface to know what is what.
+
+To make sure all sound clips are loaded into the game, run `ISound#Prime()` to prime the sound. This will work for every item in a container, so only the topmost sound needs to be primed.
 
 Each ISound has a few values that can be modified to change the properties of a sound. All of these modifications cascade through a container. That means that if a Random Container's volume is set to 0.5, all of its children will play with the max volume being 0.5 as well. If a child has a volume of 0.5 as well, then its volume played volume will be 0.25.
 
