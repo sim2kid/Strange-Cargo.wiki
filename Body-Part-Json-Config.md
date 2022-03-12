@@ -26,6 +26,8 @@ Other notes on part importing:
 | Sound | String | `"Sound": "Footsteps/Fish"` | (As of v0.1.24) This field is only loaded for legs. It designates the footstep profile to use. These sounds are loaded from the **StreamingAssets > Sound** folder. So, **StreamingAssets > Sound > Footsteps > Cat** would be written as `"Footsteps/Cat"`. |
 | Offset | Array of 3 Floats | `"Offset": [0, 0.9, -0.21]` | The offset allows you to move a bone (defined in OffsetBone) any distance in meters. This is useful if the head or other object you made needs to be adjusted from the standard position to its final position. |
 | OffsetBone | String | `"OffsetBone": "joint_head"` | This lists the name of the bone that should be offset with the "Offset" property. Make sure you use a standard bone or this process may fail. | 
+| Eyes | String | `"Eyes": "honsey-eyes.gltf"` | On a head, this mesh will be used for the Eyes. | 
+| Mouth | String | `"Mouth": "honsey-mouth.gltf"` | On a head, this mesh will be used for the Mouth. | 
 
 ## Example Config Files
 <details>
