@@ -1,5 +1,7 @@
 Welcome to the Strange Cargo wiki!
 
+💖 PLAY the LATEST BUILD [HERE](https://sim2kid.itch.io/strange-cargo) ! 💖
+
 # Documentation
 * [Sound Engine](https://github.com/sim2kid/Strange-Cargo/wiki/Sound-Engine) - The manual for the audio system in the game.
 * [Saving/Loading](https://github.com/sim2kid/Strange-Cargo/wiki/Persistent-Data-System) - How data is saved/loaded in the game.
